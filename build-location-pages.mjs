@@ -512,11 +512,10 @@ const relatedInsights = {
 };
 
 const esc = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
-const telegramIcon = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>';
 const whatsappIcon = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>';
-const headerSocials = `<div class="header-socials" aria-label="Contact Oleg Cherkas"><a class="header-social" href="https://www.linkedin.com/in/oleg-cherkas" target="_blank" rel="noopener" aria-label="LinkedIn">in</a><a class="header-social" href="https://t.me/olegikus" target="_blank" rel="noopener" aria-label="Telegram">${telegramIcon}</a></div>`;
-const mobileSocials = `<div class="mobile-socials" aria-label="Contact Oleg Cherkas"><a href="https://www.linkedin.com/in/oleg-cherkas" target="_blank" rel="noopener" aria-label="LinkedIn">in</a><a href="https://t.me/olegikus" target="_blank" rel="noopener" aria-label="Telegram">${telegramIcon}</a></div>`;
-const footerSocials = `<div class="social-links" aria-label="Contact Oleg Cherkas"><a href="https://www.linkedin.com/in/oleg-cherkas" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">in</a><a href="https://t.me/olegikus" target="_blank" rel="noopener" class="social-link" aria-label="Telegram">${telegramIcon}</a></div>`;
+const headerSocials = `<div class="header-socials" aria-label="Contact Oleg Cherkas"><a class="header-social" href="https://www.linkedin.com/in/oleg-cherkas" target="_blank" rel="noopener" aria-label="LinkedIn">in</a></div>`;
+const mobileSocials = `<div class="mobile-socials" aria-label="Contact Oleg Cherkas"><a href="https://www.linkedin.com/in/oleg-cherkas" target="_blank" rel="noopener" aria-label="LinkedIn">in</a></div>`;
+const footerSocials = `<div class="social-links" aria-label="Contact Oleg Cherkas"><a href="https://www.linkedin.com/in/oleg-cherkas" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">in</a></div>`;
 const locationNav = `<nav class="site-nav"><a href="/" class="nav-logo" aria-label="Oleg Cherkas home"><img src="/uploads/linkeol-logo-clean.png" alt="Linkeol"></a><ul class="nav-links"><li><a href="/">Home</a></li><li><a href="/about/">About</a></li><li><a href="/services.html">Services</a></li><li><a href="/locations/" aria-current="page">Locations</a></li><li><a href="/results/">Results</a></li><li><a href="/blog">Blog</a></li><li><a href="/contact">Contact</a></li></ul><div class="nav-actions">${headerSocials}<a href="https://calendly.com/oleg-olegcherkas/30min" target="_blank" class="nav-cta">Book a call</a></div><button class="burger" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button></nav>`;
 const locationMobileMenu = `<div class="mobile-menu" id="mobileMenu"><a href="/">Home</a><a href="/about/">About</a><a href="/services.html">Services</a><a href="/locations/">Locations</a><a href="/results/">Results</a><a href="/blog">Blog</a><a href="/contact">Contact</a>${mobileSocials}</div>`;
 const locationFooter = `<footer><div class="footer-left"><div class="footer-copy">© 2026 Oleg Cherkas</div>${footerSocials}</div><nav class="footer-nav"><a href="/">Home</a><a href="/about/">About</a><a href="/services.html">Services</a><a href="/locations/">Locations</a><a href="/results/">Results</a><a href="/blog">Blog</a><a href="/contact">Contact</a></nav></footer>`;
@@ -569,7 +568,7 @@ ${relatedInsight}
 <section class="page-section"><div class="section-inner"><div class="section-heading"><div class="eyebrow">Related markets</div><h2>Continue exploring</h2></div><div class="related-grid">${related}</div></div></section></main>
 <section class="cta"><div class="cta-inner"><div><h2>${esc(page.cta)}</h2><p>Start with the market, the account and the decision maker - not a generic regional template.</p></div><a href="https://calendly.com/oleg-olegcherkas/30min" target="_blank" class="btn-primary">Book a strategy call →</a></div></section>
 ${locationFooter}
-<script src="/site-navigation.js?v=7"></script></body></html>`;
+<script src="/site-navigation.js?v=8"></script></body></html>`;
 }
 
 for (const page of pages) {
@@ -622,7 +621,7 @@ for (const item of existingPageHrCards) {
   html = html.replace('<a class="proof-link" href="/insights/from-cold-profile-to-200-enterprise-meetings-a-linkedin-growth-case-study/">Read the case study →</a>', '<a class="proof-link" href="/results/">See campaign results →</a>');
   html = html.replace(/<script>const burger=document\.querySelector\('\.burger'\);[\s\S]*?<\/script>/, '');
   if (!html.includes('/site-navigation.js')) {
-    html = html.replace('</body>', '<script src="/site-navigation.js?v=7"></script>\n</body>');
+    html = html.replace('</body>', '<script src="/site-navigation.js?v=8"></script>\n</body>');
   }
   if (!html.includes('/v2-overrides.css')) {
     html = html.replace('</head>', '<link rel="stylesheet" href="/v2-overrides.css?v=23"></head>');
