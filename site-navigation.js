@@ -22,8 +22,7 @@
   ];
   const logo = '/uploads/oc-logo-exact.jpg';
   const socialUrls = {
-    linkedin: 'https://www.linkedin.com/in/oleg-cherkas',
-    telegram: 'https://t.me/olegikus'
+    linkedin: 'https://www.linkedin.com/in/oleg-cherkas'
   };
   const paths = {
     linkedin: '<path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.04c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zm1.78 13.02H3.56V9h3.56v11.45zM22.23 0H1.77A1.75 1.75 0 0 0 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45A1.76 1.76 0 0 0 24 22.27V1.73C24 .77 23.2 0 22.22 0z"/>',
@@ -177,7 +176,7 @@
       const cta = nav.querySelector(':scope > .nav-cta');
       actions = document.createElement('div');
       actions.className = 'nav-actions';
-      actions.innerHTML = `<div class="header-socials"><a class="header-social" href="${socialUrls.linkedin}" target="_blank" rel="noopener" aria-label="LinkedIn">${icon('linkedin')}</a><a class="header-social" href="${socialUrls.telegram}" target="_blank" rel="noopener" aria-label="Telegram">${icon('telegram')}</a></div>`;
+      actions.innerHTML = `<div class="header-socials"><a class="header-social" href="${socialUrls.linkedin}" target="_blank" rel="noopener" aria-label="LinkedIn">${icon('linkedin')}</a></div>`;
       if (cta) actions.append(cta);
       nav.append(actions);
     }
@@ -193,7 +192,7 @@
     if (!mobileSocials) {
       mobileSocials = document.createElement('div');
       mobileSocials.className = 'oc-mobile-header-socials';
-      mobileSocials.innerHTML = `<a href="${socialUrls.linkedin}" target="_blank" rel="noopener" aria-label="LinkedIn">${icon('linkedin')}</a><a href="${socialUrls.telegram}" target="_blank" rel="noopener" aria-label="Telegram">${icon('telegram')}</a>`;
+      mobileSocials.innerHTML = `<a href="${socialUrls.linkedin}" target="_blank" rel="noopener" aria-label="LinkedIn">${icon('linkedin')}</a>`;
       const burger = nav.querySelector('.burger');
       if (burger) burger.before(mobileSocials);
       else nav.append(mobileSocials);
