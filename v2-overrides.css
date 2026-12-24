@@ -237,6 +237,10 @@ section, .section, .page-section, .hero, .service-hero, .contact-section {
   font-size: clamp(52px, 4.6vw, 72px) !important;
   line-height: .98 !important;
 }
+/* iPad in landscape: the 52px minimum ran under the photo. */
+@media (min-width: 961px) and (max-width: 1139px) {
+  .preview-page-index-html .hero h1 { font-size: calc(11.25vw - 77px) !important; }
+}
 .preview-page-index-html .hero h1 > span {
   display: block !important;
   white-space: nowrap !important;
